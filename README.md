@@ -7,7 +7,6 @@ A hardware implementation of a 32-bit RISC-V processor supporting the **RV32I** 
 ## 🏗️ Pipeline Architecture
 
 ![Pipeline Architecture](./docs/pipeline_architecture.png)
-*(Replace `./docs/pipeline_architecture.png` with the actual path to your PNG diagram)*
 
 ---
 
