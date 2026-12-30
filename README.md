@@ -1,4 +1,4 @@
-# 🚀 RV32IM 5-Stage Pipelined Processor
+#  RV32IM 5-Stage Pipelined Processor
 
 A hardware implementation of a 32-bit RISC-V processor supporting the **RV32I** (Base Integer) and **RV32M** (Multiplication & Division) instruction set extensions using a classic 5-stage pipeline architecture.
 
@@ -45,19 +45,19 @@ A hardware implementation of a 32-bit RISC-V processor supporting the **RV32I** 
 
 > **Status Legend:** `📝 Planned` | `🔨 In Progress` | `🧪 Testing` | `✅ Done`
 
-| Ins Type | Subtype | Extension | Instructions | Count | Status |
-| :--- | :--- | :---: | :--- | :---: | :---: |
-| **R-type** | Integer ALU | RV32I | `ADD`, `SUB`, `SLL`, `SLT`, `SLTU`, `XOR`, `SRL`, `SRA`, `OR`, `AND` | 10 | 📝 Planned |
-| **R-type** | Multiply / Divide | RV32M | `MUL`, `MULH`, `MULHSU`, `MULHU`, `DIV`, `DIVU`, `REM`, `REMU` | 8 | 📝 Planned |
-| **I-type** | Jump | RV32I | `JALR` | 1 | 📝 Planned |
-| **I-type** | Load | RV32I | `LB`, `LH`, `LW`, `LBU`, `LHU` | 5 | 📝 Planned |
-| **I-type** | ALU Immediate / Shifts | RV32I | `ADDI`, `SLTI`, `SLTIU`, `XORI`, `ORI`, `ANDI`, `SLLI`, `SRLI`, `SRAI` | 9 | 📝 Planned |
-| **B-type** | Branch | RV32I | `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU` | 6 | 📝 Planned |
-| **S-type** | Store | RV32I | `SB`, `SH`, `SW` | 3 | 📝 Planned |
-| **U-type** | Upper Immediate | RV32I | `LUI`, `AUIPC` | 2 | 📝 Planned |
-| **J-type** | Jump | RV32I | `JAL` | 1 | 📝 Planned |
-| **System / Fence** | Memory Ordering / System | RV32I | `FENCE`, `FENCE.TSO`, `PAUSE`, `ECALL`, `EBREAK` *(I-type encoding layout)* | 5 | 📝 Planned |
-| **Total** | | **RV32IM** | **All Instructions** | **50** | **0 / 50 Done** |
+| Ins Type | Subtype | Instructions | Count | Status |
+| :--- | :--- | :--- | :---: | :---: |
+| **R-type** | Integer ALU | `ADD`, `SUB`, `SLL`, `SLT`, `SLTU`, `XOR`, `SRL`, `SRA`, `OR`, `AND` | 10 | 📝 Planned |
+| **R-type** | Multiply / Divide | `MUL`, `MULH`, `MULHSU`, `MULHU`, `DIV`, `DIVU`, `REM`, `REMU` | 8 | 📝 Planned |
+| **I-type** | Jump |  `JALR` | 1 | 📝 Planned |
+| **I-type** | Load |  `LB`, `LH`, `LW`, `LBU`, `LHU` | 5 | 📝 Planned |
+| **I-type** | ALU Immediate / Shifts |  `ADDI`, `SLTI`, `SLTIU`, `XORI`, `ORI`, `ANDI`, `SLLI`, `SRLI`, `SRAI` | 9 | 📝 Planned |
+| **B-type** | Branch |  `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU` | 6 | 📝 Planned |
+| **S-type** | Store |  `SB`, `SH`, `SW` | 3 | 📝 Planned |
+| **U-type** | Upper Immediate |  `LUI`, `AUIPC` | 2 | 📝 Planned |
+| **J-type** | Jump |  `JAL` | 1 | 📝 Planned |
+| **System / Fence** | Memory Ordering / System |  `FENCE`, `FENCE.TSO`, `PAUSE`, `ECALL`, `EBREAK` *(I-type encoding layout)* | 5 | 📝 Planned |
+| **Total** |  **All Instructions** | **50** | **0 / 50 Done** |
 
 ---
 
@@ -83,3 +83,33 @@ RV32IM-Pipeline/
 ├── docs/                 # Documentation assets (pipeline_architecture.png, etc.)
 └── README.md             # Project overview and implementation tracker
 ```
+---
+
+## 🔧 Prerequisites
+---
+## 🚀 Getting Started
+---
+## 🎮 Simulation
+---
+## 🧪 Testing
+
+---
+
+## 👥 Team
+
+### Team Members
+- **E/22/322** - Rashmika U. D. T.  ([e22322@eng.pdn.ac.lk](mailto:e22322@eng.pdn.ac.lk))
+- **E/22/131** - Hansika I. H. D. C.  ([e22131@eng.pdn.ac.lk](mailto:e22131@eng.pdn.ac.lk))
+- **E/22/427** - Wickramarathna G. G. H. G.  ([e22427@eng.pdn.ac.lk](mailto:e22427@eng.pdn.ac.lk))
+
+---
+
+## 🔗 Links
+
+- **Project Repository**: [GitHub](https://github.com/cepdnaclk/e22-co5210-RV32IM-pipeline-implementation-G08/tree/main)
+- **Project Page**: [GitHub Pages]()
+- **Department**: [Computer Engineering, UoP](http://www.ce.pdn.ac.lk/)
+- **University**: [University of Peradeniya](https://eng.pdn.ac.lk/)
+- **RISC-V Specifications**: [RISC-V ISA Manual](https://riscv.org/technical/specifications/)
+
+---
